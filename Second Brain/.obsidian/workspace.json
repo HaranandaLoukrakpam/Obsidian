@@ -8,79 +8,79 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b7ca142dd0f82327",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tags/Accelerators.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Accelerators"
-            }
-          },
-          {
-            "id": "c7434e811ac7abfb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "College/Semester 5/High Performance Computing/Sessional-1 HPC.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Sessional-1 HPC"
-            }
-          },
-          {
-            "id": "f3210f6c4ec1087a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "College/Semester 5/High Performance Computing/Sessional-2 HPC.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Sessional-2 HPC"
-            }
-          },
-          {
             "id": "c68ac4005af3f03b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tags/1's Complement.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "1's Complement"
+            }
+          },
+          {
+            "id": "7048060e41628167",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tags/Accuracy Paradox.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Accuracy Paradox"
+            }
+          },
+          {
+            "id": "ad696f6f94b6666c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "College/Semester 5/Predictive Analysis/Sessional-1 Predictive Analysis.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sessional-1 Predictive Analysis"
+            }
+          },
+          {
+            "id": "e5c95ac61cdc03dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -279,34 +279,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "c68ac4005af3f03b",
+  "active": "e5c95ac61cdc03dc",
   "lastOpenFiles": [
-    "Analytical Modeling.md",
+    "College/Semester 5/Predictive Analysis/Sessional-1 Predictive Analysis.md",
     "College/Semester 5/Predictive Analysis/Part 1 — Foundations of Predictive Analytics.md",
-    "Data Management.md",
-    "Insights.md",
-    "Data-Driven Decision Making.md",
-    "Statistical Analysis.md",
-    "College/Semester 5/Predictive Analysis/Part 8 — Practical Projects and Applications.md",
-    "College/Semester 5/Predictive Analysis/Part 7 — IBM SPSS Modeler and Practical Implementation.md",
-    "College/Semester 5/Predictive Analysis/Part 6 — Association Rule Mining.md",
-    "College/Semester 5/Predictive Analysis/Part 5 — Unsupervised Machine Learning.md",
-    "College/Semester 5/Predictive Analysis/Part 4 — Model Evaluation and Optimization.md",
-    "College/Semester 5/Predictive Analysis/Part 3 — Supervised Machine Learning.md",
-    "College/Semester 5/Predictive Analysis/Part 2 — Data Understanding and Preparation.md",
     "Tags/1. Scikit-learn (sklearn).md",
-    "Application Layer – TCP/IP.md",
-    "Tags/Accelerators.md",
-    "College/Semester 5/High Performance Computing/Unit-1 Fundamentals of HPC and Parallel Architectures.md",
-    "College/Semester 5/High Performance Computing/Unit-3 Performance Analysis and Optimization.md",
-    "College/Semester 5/High Performance Computing/Sessional-2 HPC.md",
-    "College/Semester 5/High Performance Computing/Sessional-1 HPC.md",
-    "College/Semester 5/High Performance Computing/Performance Analysis and Optimization.md",
-    "College/Semester 5/High Performance Computing/Unit-5.md",
-    "College/Semester 5/High Performance Computing/Unit-4 Accelerators, Clusters and Cloud HPC.md",
-    "College/Semester 5/High Performance Computing/Unit-2 Parallel Programming Models.md",
-    "Tags/Machine Learning (ML).md",
-    "Tags/Artificial Intelligence (AI).md",
+    "Tags/1's Complement.md",
+    "Tags/3. PyTorch.md",
+    "Tags/ExecuTorch.md",
+    "Tags/TorchAudio.md",
+    "Tags/TorchVision.md",
+    "Tags/Fully Sharded Data Parallel.md",
+    "Tags/DistributedDataParallel.md",
+    "Tags/TorchInductor.md",
+    "Tags/TorchDynamo.md",
+    "Tags/torch.compile.md",
+    "Tags/torch.nn.md",
+    "Tags/Directed Acyclic Graph.md",
+    "Tags/Autograd.md",
+    "Tags/Define-by-Run.md",
+    "Tags/PyTorch Foundation.md",
+    "Tags/2. TensorFlow.md",
+    "Tags/TensorFlow Extended.md",
+    "Tags/LiteRT.md",
+    "Tags/TensorBoard.md",
+    "Tags/AutoGraph.md",
+    "Tags/Computational Graphs.md",
+    "Tags/Eager Execution.md",
+    "Tags/Tensors.md",
+    "Tags/Recode into Same ",
     "Tags/Parallel I",
     "Tags/Input",
     "Tags/RTS",
@@ -316,7 +317,6 @@
     "Tags/Internet Protocol (IPv4",
     "TCP",
     "Tags/Computer Systems Engineering ",
-    "Tags/Hardware ",
     "Untitled.canvas",
     "Pasted image 20260721213748.png",
     "Tags/Pasted image 20260721213738.png"

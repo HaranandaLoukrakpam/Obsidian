@@ -18,28 +18,28 @@
       "query": "path:Books  ",
       "color": {
         "a": 1,
-        "rgb": 16759435
+        "rgb": 11141002
       }
     },
     {
       "query": "path:College  ",
       "color": {
         "a": 1,
-        "rgb": 16768973
+        "rgb": 13500364
       }
     },
     {
       "query": "path:Learning  ",
       "color": {
         "a": 1,
-        "rgb": 7511203
+        "rgb": 10645873
       }
     },
     {
       "query": "path:Projects  ",
       "color": {
         "a": 1,
-        "rgb": 16767398
+        "rgb": 16754878
       }
     }
   ],
@@ -49,10 +49,10 @@
   "nodeSizeMultiplier": 0.997426841574167,
   "lineSizeMultiplier": 0.996932391523713,
   "collapse-forces": false,
-  "centerStrength": 0.698990918264379,
+  "centerStrength": 0.501009081735621,
   "repelStrength": 20,
-  "linkStrength": 0.30343087790111,
-  "linkDistance": 500,
-  "scale": 0.0889892578125,
+  "linkStrength": 0.804843592330979,
+  "linkDistance": 208,
+  "scale": 0.01171875,
   "close": true
 }

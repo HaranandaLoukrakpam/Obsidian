@@ -71,7 +71,7 @@ In [[Variable View]], every variable is configured using specific attributes tha
 - **[[Sort Cases]]:** Orders rows ascending or descending by one or more variables.
 - **[[Select Cases]]:** Filters rows based on logical conditions or random sampling.
 - **[[Compute Variable]]:** Derives new numerical fields using mathematical expressions.
-- **[[Recode into Same / Different Variables]]:** Reclassifies existing values or bins continuous variables into categories.
+- **[[ Different Variables]]:** Reclassifies existing values or bins continuous variables into categories.
 
 ---
 
