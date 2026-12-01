@@ -8,54 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c68ac4005af3f03b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tags/1's Complement.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "1's Complement"
-            }
-          },
-          {
-            "id": "7048060e41628167",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tags/Accuracy Paradox.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Accuracy Paradox"
-            }
-          },
-          {
             "id": "ad696f6f94b6666c",
             "type": "leaf",
             "state": {
@@ -102,9 +54,19 @@
               "icon": "lucide-file",
               "title": "Part 1 — Foundations of Predictive Analytics"
             }
+          },
+          {
+            "id": "3b61391c53e66f9a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -281,32 +243,33 @@
   },
   "active": "e5c95ac61cdc03dc",
   "lastOpenFiles": [
-    "College/Semester 5/Predictive Analysis/Sessional-1 Predictive Analysis.md",
+    "Tags/Statistical Modeling.md",
     "College/Semester 5/Predictive Analysis/Part 1 — Foundations of Predictive Analytics.md",
-    "Tags/1. Scikit-learn (sklearn).md",
-    "Tags/1's Complement.md",
-    "Tags/3. PyTorch.md",
-    "Tags/ExecuTorch.md",
-    "Tags/TorchAudio.md",
-    "Tags/TorchVision.md",
-    "Tags/Fully Sharded Data Parallel.md",
-    "Tags/DistributedDataParallel.md",
-    "Tags/TorchInductor.md",
-    "Tags/TorchDynamo.md",
-    "Tags/torch.compile.md",
-    "Tags/torch.nn.md",
-    "Tags/Directed Acyclic Graph.md",
-    "Tags/Autograd.md",
-    "Tags/Define-by-Run.md",
-    "Tags/PyTorch Foundation.md",
-    "Tags/2. TensorFlow.md",
-    "Tags/TensorFlow Extended.md",
-    "Tags/LiteRT.md",
-    "Tags/TensorBoard.md",
-    "Tags/AutoGraph.md",
-    "Tags/Computational Graphs.md",
-    "Tags/Eager Execution.md",
-    "Tags/Tensors.md",
+    "brms.md",
+    "mgcv.md",
+    "lme4.md",
+    "Stan.md",
+    "Posterior Distribution.md",
+    "Likelihood Function.md",
+    "Prior Distribution.md",
+    "Bayesian Estimation.md",
+    "Spline Regression.md",
+    "Generalized Additive Models.md",
+    "Kernel Density Estimation.md",
+    "Semiparametric Models.md",
+    "Non-Parametric Models.md",
+    "State-Space Models.md",
+    "Moving Average.md",
+    "Autoregressive.md",
+    "Time Series Models.md",
+    "Mixed-Effects Models.md",
+    "Poisson Regression.md",
+    "Link Function.md",
+    "Exponential Family.md",
+    "Linear Models.md",
+    "Tags/Finance and Banking.md",
+    "Tags/Data Mining.md",
+    "A",
     "Tags/Recode into Same ",
     "Tags/Parallel I",
     "Tags/Input",
@@ -316,7 +279,6 @@
     "Application Layer – TCP",
     "Tags/Internet Protocol (IPv4",
     "TCP",
-    "Tags/Computer Systems Engineering ",
     "Untitled.canvas",
     "Pasted image 20260721213748.png",
     "Tags/Pasted image 20260721213738.png"
