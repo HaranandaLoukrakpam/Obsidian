@@ -120,5 +120,5 @@ $$S(16) = 0.20 + 16(0.80) = 13$$
 This demonstrates that large-scale HPC systems remain effective when tackling larger datasets rather than trying to speed up a fixed, small problem.
 
 #### e) Suggest two optimization techniques that could improve the performance of the application.
-1. **Reducing the [[Serial Fraction]] (Algorithmic Refactoring):** Identify bottlenecks in the 20% serial code (such as I/O operations, [[Lock Contention]], or sequential initialization) and replace them with [[Parallel I/O]], [[Lock-Free Data Structures]], or parallel algorithms to raise the [[Amdahl's Law]] ceiling.
+1. **Reducing the [[Serial Fraction]] (Algorithmic Refactoring):** Identify bottlenecks in the 20% serial code (such as I/O operations, [[Lock Contention]], or sequential initialization) and replace them with [[Tags/Parallel I/O]], [[Lock-Free Data Structures]], or parallel algorithms to raise the [[Amdahl's Law]] ceiling.
 2. **[[Load Balancing]] and [[Communication Optimization]]:** Distribute parallel workloads evenly across processors to prevent stragglers, and overlap computation with inter-processor communication (e.g., using non-blocking [[MPI]] calls) to hide latency.

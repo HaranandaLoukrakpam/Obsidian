@@ -388,7 +388,7 @@ An FPGA generally contains:
     
 2. [[Programmable Interconnects]] – Connect different logic blocks.
     
-3. [[Input/Output Blocks (IOBs)]] – Connect the FPGA to external devices.
+3. [[Output Blocks (IOBs)]] – Connect the FPGA to external devices.
     
 4. [[Block RAM]] – Provides on-chip memory.
     

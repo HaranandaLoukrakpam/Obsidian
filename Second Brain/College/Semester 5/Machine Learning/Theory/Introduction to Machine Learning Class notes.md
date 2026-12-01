@@ -1,4 +1,4 @@
-# [[UNIT-1]]
+# [[Tags/UNIT-1]]
 
 ## [[1. What is ML]]
 - [[Machine Learning]] is the study of algorithms that allows computers to improve their performance automatically through experience (data).

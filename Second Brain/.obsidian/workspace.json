@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "College/Semester 5/High Performance Computing/Unit-2 Parallel Programming Models.md",
+                "file": "Tags/Accelerators.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Unit-2 Parallel Programming Models"
+              "title": "Accelerators"
             }
           },
           {
@@ -78,8 +78,33 @@
               "icon": "lucide-file",
               "title": "Sessional-2 HPC"
             }
+          },
+          {
+            "id": "c68ac4005af3f03b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "College/Semester 5/Predictive Analysis/Part 1 — Foundations of Predictive Analytics.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Part 1 — Foundations of Predictive Analytics"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -254,36 +279,36 @@
       "bases:Create new base": false
     }
   },
-  "active": "b7ca142dd0f82327",
+  "active": "c68ac4005af3f03b",
   "lastOpenFiles": [
+    "Analytical Modeling.md",
+    "College/Semester 5/Predictive Analysis/Part 1 — Foundations of Predictive Analytics.md",
+    "Data Management.md",
+    "Insights.md",
+    "Data-Driven Decision Making.md",
+    "Statistical Analysis.md",
+    "College/Semester 5/Predictive Analysis/Part 8 — Practical Projects and Applications.md",
+    "College/Semester 5/Predictive Analysis/Part 7 — IBM SPSS Modeler and Practical Implementation.md",
+    "College/Semester 5/Predictive Analysis/Part 6 — Association Rule Mining.md",
+    "College/Semester 5/Predictive Analysis/Part 5 — Unsupervised Machine Learning.md",
+    "College/Semester 5/Predictive Analysis/Part 4 — Model Evaluation and Optimization.md",
+    "College/Semester 5/Predictive Analysis/Part 3 — Supervised Machine Learning.md",
+    "College/Semester 5/Predictive Analysis/Part 2 — Data Understanding and Preparation.md",
+    "Tags/1. Scikit-learn (sklearn).md",
+    "Application Layer – TCP/IP.md",
+    "Tags/Accelerators.md",
     "College/Semester 5/High Performance Computing/Unit-1 Fundamentals of HPC and Parallel Architectures.md",
+    "College/Semester 5/High Performance Computing/Unit-3 Performance Analysis and Optimization.md",
     "College/Semester 5/High Performance Computing/Sessional-2 HPC.md",
     "College/Semester 5/High Performance Computing/Sessional-1 HPC.md",
+    "College/Semester 5/High Performance Computing/Performance Analysis and Optimization.md",
     "College/Semester 5/High Performance Computing/Unit-5.md",
-    "Machine Learning (ML).md",
-    "Artificial Intelligence (AI).md",
     "College/Semester 5/High Performance Computing/Unit-4 Accelerators, Clusters and Cloud HPC.md",
-    "Containerization.md",
-    "Google Cloud Batch.md",
-    "Google Cloud Storage.md",
-    "Google Kubernetes Engine (GKE).md",
-    "Google Compute Engine.md",
-    "Google Cloud Platform (GCP).md",
-    "Azure CycleCloud.md",
-    "Azure Storage.md",
-    "Azure Virtual Machines.md",
-    "Microsoft Azure.md",
-    "Elastic Fabric Adapter.md",
-    "AWS ParallelCluster.md",
-    "Amazon FSx for Lustre.md",
-    "Amazon EC2.md",
-    "Amazon Web Services (AWS).md",
-    "Cloud HPC.md",
-    "LSF.md",
-    "HTCondor.md",
-    "PBS Professional.md",
-    "Parallel I",
-    "Input",
+    "College/Semester 5/High Performance Computing/Unit-2 Parallel Programming Models.md",
+    "Tags/Machine Learning (ML).md",
+    "Tags/Artificial Intelligence (AI).md",
+    "Tags/Parallel I",
+    "Tags/Input",
     "Tags/RTS",
     "Tags/CSMA",
     "Tags/Transport Layer – TCP",

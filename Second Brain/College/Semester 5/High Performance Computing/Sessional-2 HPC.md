@@ -98,7 +98,7 @@ $$E = \frac{S}{N} = \frac{T_s}{N \cdot T_p}$$
   - **Network Performance:** On-premise [[InfiniBand]] with [[RDMA]] avoids the network latency and data egress costs associated with public cloud platforms for tightly coupled simulations.
 
 #### 2. [[Resource Scheduling]]
-- **Workload Manager:** Deploy [[Slurm]] (Simple Linux Utility for Resource Management).
+- **Workload Manager:** Deploy [[SLURM]] (Simple Linux Utility for Resource Management).
 - **Scheduling Policies:**
   - **[[Backfill Scheduling]]:** Allows smaller jobs to fill idle resource gaps without delaying high-priority, large-scale simulation jobs, maximizing cluster utilization.
   - **[[Topology-Aware Scheduling]]:** Allocates nodes that are physically close on the network switches to minimize communication hops and latency.
@@ -108,4 +108,4 @@ $$E = \frac{S}{N} = \frac{T_s}{N \cdot T_p}$$
 - **Higher [[FLOPS per Watt]]:** Using GPUs for the primary computational load delivers significantly higher energy efficiency compared to an equivalent CPU-only cluster.
 - **[[DVFS]] (Dynamic Voltage and Frequency Scaling):** Automatically lowers CPU/GPU clock frequencies during memory-bound or communication-heavy phases to reduce dynamic power consumption.
 - **[[Direct-to-Chip Liquid Cooling]]:** Replaces traditional air cooling to efficiently dissipate heat from high-TDP GPUs, lowering the data center's [[PUE]] (Power Usage Effectiveness).
-- **Power-Aware Scheduling:** Configures [[Slurm]] to power down or suspend idle nodes during off-peak periods and schedule non-urgent batch jobs when renewable energy or lower electricity tariffs are available.
+- **Power-Aware Scheduling:** Configures [[SLURM]] to power down or suspend idle nodes during off-peak periods and schedule non-urgent batch jobs when renewable energy or lower electricity tariffs are available.
