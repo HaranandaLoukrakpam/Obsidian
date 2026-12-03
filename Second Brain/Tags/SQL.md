@@ -41,5 +41,5 @@ Unlike its written syntax order, an [[SQL]] query engine evaluates clauses in th
 
 ## Boundaries
 
-* **Declarative vs. Procedural:** Standard [[SQL]] specifies *what* data to retrieve rather than *how* the [[Query Optimizer]] executes physical index scans or hash joins; procedural extensions (e.g., [[PL/pgSQL]], [[T-SQL]]) add loops, variables, and stored procedures.
+* **Declarative vs. Procedural:** Standard [[SQL]] specifies *what* data to retrieve rather than *how* the [[Query Optimizer]] executes physical index scans or hash joins; procedural extensions (e.g., [[pgSQL]], [[T-SQL]]) add loops, variables, and stored procedures.
 * **[[SQL]] vs. [[NoSQL]]:** [[SQL]] enforces rigid schemas, normalization, and strong [[ACID]] transactional consistency, whereas [[NoSQL]] databases (e.g., [[MongoDB]], [[Redis]], [[Cassandra]]) prioritize horizontal scalability and flexible document, key-value, or wide-column storage.
