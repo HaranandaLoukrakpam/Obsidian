@@ -1191,6 +1191,7 @@ $$
 \text{Coverage} = \frac{90}{100}\times100  
 $$
 
+
 $$  
 \boxed{\text{Coverage}=90%}  
 $$
@@ -1513,12 +1514,12 @@ The resulting score is 8.3 out of 10.
 
 ### 12.1 Functional vs Non-Functional Requirements
 
-|Functional|Non-Functional|
-|---|---|
-|Defines system functionality|Defines system quality|
-|Describes system operations|Describes performance and constraints|
-|Example: User registration|Example: 99.9% availability|
-|Tested using functional tests|Tested using performance and quality tests|
+| Functional                    | Non-Functional                             |
+| ----------------------------- | ------------------------------------------ |
+| Defines system functionality  | Defines system quality                     |
+| Describes system operations   | Describes performance and constraints      |
+| Example: User registration    | Example: 99.9% availability                |
+| Tested using functional tests | Tested using performance and quality tests |
 
 ### 12.2 Informal vs Formal Specification
 

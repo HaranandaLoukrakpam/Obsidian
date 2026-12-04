@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "College/Semester 5/Software Engineering/Theory/Unit I — Software Development Life Cycle and Function-Oriented Design.md",
+                "file": "College/Semester 5/Software Engineering/Theory/Unit II — Software Requirements, Analysis and Specification.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Unit I — Software Development Life Cycle and Function-Oriented Design"
+              "title": "Unit II — Software Requirements, Analysis and Specification"
             }
           },
           {
@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "College/Semester 5/Software Engineering/Theory/Sessional-1 Software Engineering.md",
+                "file": "College/Semester 5/Software Engineering/Theory/Unit III — Object-Oriented Design, Coding and Testing.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,10 +52,35 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Sessional-1 Software Engineering"
+              "title": "Unit III — Object-Oriented Design, Coding and Testing"
+            }
+          },
+          {
+            "id": "a742143b2b690425",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "College/Semester 5/Software Engineering/Theory/Sessional-2 Software Engineering.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sessional-2 Software Engineering"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -230,11 +255,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "24db867b3ef8b5ef",
+  "active": "b1df06f4cc0b9674",
   "lastOpenFiles": [
+    "College/Semester 5/Software Engineering/Theory/Unit II — Software Requirements, Analysis and Specification.md",
+    "College/Semester 5/Software Engineering/Theory/Unit III — Object-Oriented Design, Coding and Testing.md",
+    "College/Semester 5/Software Engineering/Theory/Unit IV — Software Project Management.md",
+    "College/Semester 5/Software Engineering/Theory/Unit V — Modern Software Quality Engineering.md",
     "College/Semester 5/Software Engineering/Theory/Sessional-1 Software Engineering.md",
-    "College/Semester 5/Software Engineering/Theory/Unit I — Software Development Life Cycle and Function-Oriented Design.md",
     "College/Semester 5/Software Engineering/Theory/Sessional-2 Software Engineering.md",
+    "College/Semester 5/Software Engineering/Theory/Unit I — Software Development Life Cycle and Function-Oriented Design.md",
+    "Linux Kernel.md",
+    "Java Virtual Machine.md",
+    "Portability.md",
+    "Maintainability.md",
+    "Tags/Entity Relationship Diagram (ERD).md",
     "Use Cases.md",
     "UML Activity Diagram.md",
     "Questionnaires.md",
@@ -249,15 +283,6 @@
     "Level-1 DFD.md",
     "Level-0 DFD.md",
     "Data Flow.md",
-    "Data Store.md",
-    "External Entity.md",
-    "System Design.md",
-    "Software Requirements Specification.md",
-    "Merge Sort.md",
-    "Documentation.md",
-    "Software Product.md",
-    "Program.md",
-    "College/Semester 5/Software Engineering/Theory/Important notes.md",
     "CI/CD",
     "CI",
     "Tags/PL",
