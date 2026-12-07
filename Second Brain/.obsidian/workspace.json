@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tags/Classical Waterfall Model.md",
+                "file": "College/Semester 5/Software Engineering/Theory/Unit III — Object-Oriented Design, Coding and Testing.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Classical Waterfall Model"
+              "title": "Unit III — Object-Oriented Design, Coding and Testing"
+            }
+          },
+          {
+            "id": "675441c2be343bac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "College/Semester 5/Software Engineering/Theory/Sessional-1 Software Engineering.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Sessional-1 Software Engineering"
             }
           },
           {
@@ -61,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "College/Semester 5/Software Engineering/Theory/Sessional-2 Software Engineering.md",
+                "file": "Tags/Accountability.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,11 +100,45 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Sessional-2 Software Engineering"
+              "title": "Accountability"
+            }
+          },
+          {
+            "id": "ecee1384cc83531d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "College/Semester 5/Software Engineering/Theory/Unit I — Software Development Life Cycle and Function-Oriented Design.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Unit I — Software Development Life Cycle and Function-Oriented Design"
+            }
+          },
+          {
+            "id": "54fee037771aa8fa",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -255,34 +313,34 @@
       "bases:Create new base": false
     }
   },
-  "active": "d8fc3adb52488e4b",
+  "active": "54fee037771aa8fa",
   "lastOpenFiles": [
-    "College/Semester 5/Software Engineering/Theory/Unit III — Object-Oriented Design, Coding and Testing.md",
-    "College/Semester 5/Software Engineering/Theory/Unit II — Software Requirements, Analysis and Specification.md",
-    "College/Semester 5/Software Engineering/Theory/Unit IV — Software Project Management.md",
-    "College/Semester 5/Software Engineering/Theory/Unit V — Modern Software Quality Engineering.md",
-    "College/Semester 5/Software Engineering/Theory/Sessional-1 Software Engineering.md",
-    "College/Semester 5/Software Engineering/Theory/Sessional-2 Software Engineering.md",
-    "College/Semester 5/Software Engineering/Theory/Unit I — Software Development Life Cycle and Function-Oriented Design.md",
-    "Tags/Linux Kernel.md",
-    "Tags/Java Virtual Machine.md",
-    "Tags/Portability.md",
-    "Tags/Maintainability.md",
-    "Tags/Entity Relationship Diagram (ERD).md",
-    "Tags/Use Cases.md",
-    "Tags/UML Activity Diagram.md",
-    "Tags/Questionnaires.md",
-    "Tags/Interviews.md",
-    "Tags/Test Cases.md",
-    "Tags/Requirements Traceability.md",
-    "Tags/Graphical User Interface.md",
-    "Tags/Voice User Interface.md",
-    "Tags/Classical Waterfall Model.md",
-    "Tags/Iterative Waterfall Model.md",
-    "Tags/Data Stores.md",
-    "Tags/Level-1 DFD.md",
-    "Tags/Level-0 DFD.md",
-    "Tags/Data Flow.md",
+    "Tags/Accountability.md",
+    "College/Semester 5/Machine Learning/Theory/Unit-5.md",
+    "Tags/REST APIs.md",
+    "Tags/Python Programming.md",
+    "Tags/Probability and Statistics.md",
+    "Tags/Derivatives and Gradients.md",
+    "Tags/Auto Scaling.md",
+    "Tags/Edge AI.md",
+    "Tags/Batch Inference.md",
+    "Tags/Online Inference.md",
+    "Tags/Cloud-Based Model Serving.md",
+    "Tags/ML Pipeline Automation.md",
+    "Tags/Machine Learning Deployment.md",
+    "Tags/Partial Dependence Plot.md",
+    "Tags/SHAP.md",
+    "Tags/LIME.md",
+    "Tags/Fairness in Machine Learning.md",
+    "Tags/Machine Learning Bias.md",
+    "Tags/Content-Based Filtering.md",
+    "Tags/Collaborative Filtering.md",
+    "Tags/Overfitting and Underfitting.md",
+    "Tags/Feedforward Neural Networks.md",
+    "Tags/Forward Propagation.md",
+    "Tags/Loss Functions.md",
+    "Tags/Neurons, Weights and Bias.md",
+    "College/Semester 5/Machine Learning/Theory/Unit-4.md",
     "CI/CD",
     "CI",
     "Tags/PL",

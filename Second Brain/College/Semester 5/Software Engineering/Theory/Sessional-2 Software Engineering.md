@@ -69,11 +69,11 @@ void calc(float x, float y) {
 2. **Lack of Error Handling / Input Validation:** There is no check for division by zero (`y == 0`) or negative physical quantities before performing the division.
     
     The formula for average speed is:
-    
+    $$
     [  
     \text{Speed} = \frac{\text{Distance}}{\text{Time}}  
     ]
-    
+    $$
 
 **Rewritten Code:**
 
